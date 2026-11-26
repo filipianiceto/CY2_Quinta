@@ -1,0 +1,52 @@
+img{
+    width: 30%;
+}
+
+img[src="geladeira1.avif"]{
+    border-radius: 50%;
+    width: 20%;
+}
+
+img[src ^= "geladeira2"]{
+    border-radius: 50%;
+}
+
+body{
+    margin: 0;
+}
+
+nav{
+    overflow: hidden;
+    background-color: lightblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+nav a{
+    display: inline-block;
+    float: none;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: lightsteelblue;
+}
+
+#cabecalho{
+    text-align: center;
+    background-color: #c2fff8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 10px;
+    font-style: italic;
+}
+
+#conteudo{
+    display:flex;
+}
+
+.geladeiras{
+    width: 25%;
+    justify-items: center;
+}
