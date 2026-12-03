@@ -1,0 +1,59 @@
+#box{
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    background-image: url("https://http2.mlstatic.com/D_Q_NP_2X_786323-MLB88861043572_082025-P.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#box h1{
+    background-color: rgba(255, 255, 255, 0.8);
+    border-bottom: 2px solid black;
+}
+
+#box p{
+    background-color: rgba(255, 255, 255, 0.8);
+    border-bottom: 2px solid black;
+}
+
+#box2{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to top, red,rgb(255, 153, 0),rgb(255, 255, 200));
+    padding: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+#box3{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(rgb(0, 255, 0),rgb(70, 73, 255), rgb(82, 218, 255));
+    padding: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+
+    box-shadow: 5px 10px 10px 1px blue,
+                5px -10px 10px 1px green;
+
+    position: relative;
+    animation: animacao 5s 2s infinite alternate;
+}
+
+@keyframes animacao {
+    from{
+        left: 0px;
+        background: purple;
+    }
+    to{
+        left: 100px;
+        background: orange;
+    }
+}
