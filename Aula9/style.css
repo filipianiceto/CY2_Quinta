@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "MedievalSharp";
+}
+
+body{
+    background-color: bisque;
+    font-size: 20px;
+}
+
+/* Cabeçalho (header) */
+
+header{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.conteiner-topo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    width: 900px;
+    height: 150px;
+    text-align: center;
+    font-size: 1.2em;
+
+}
+
+.conteiner-topo>div input{
+    height: 30px;
+    width: 200px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+/* Conteúdo Principal (main) */
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+/* Sessão Principal */
+.conteudo-principal{
+    width: 900px;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: 0.5fr 1.5fr 1fr;
+    padding: 50px 0px;
+}
+
+.modificadores{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.modificadores>div input{
+    height: 30px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+.vdv-img{
+    display:flex;
+    flex-direction: column;
+}
+
+.vdv{
+    width: 100%;
+    height: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    padding-left: 50px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.vdv>div input{
+    height: 30px;
+    width: 95%;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.img{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+}
+
+.img img{
+    width: 100%;
+    height: 100%;
+    padding-left: 50px;
+}
+
+.biografia{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.biografia h2{
+    padding-bottom: 15px;
+}
+
+.biografia textarea{
+    border-radius: 10px;
+    resize: none;
+    padding: 5px 10px;
+    font-size: 15px;
+}
+
+/* Conteúdo Secundário */
+.conteudo-secundario{
+    margin-top: 20px;
+    width: 900px;
+    height: 300px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+}
+
+.conteudo-secundario>div>h2{
+    padding-bottom: 15px;
+}
+
+.conteudo-secundario>div>textarea{
+    width: 80%;
+    border-radius: 10px;
+    resize: none;
+}
